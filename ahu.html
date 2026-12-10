@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>공조기(AHU)·덕트·필터 위생 청소 전문 시공 | (주)케이씨종합환경</title>
+  <meta name="description" content="서울·경기·인천 전지역 출장. 건물·상가·시설 공조기(AHU) 내부 코일·드레인 팬 세정, 덕트 분진 제거, 필터 교체 및 위생 관리 전문." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <style>
+    :root { --primary:#0f3d68; --primary-dark:#08233d; --accent:#0ea5e9; --emerald:#10b981; --kakao:#fee500; --bg:#f1f5f9; --card:#fff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Malgun Gothic",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding-bottom:78px; }
+    a { text-decoration:none; color:inherit; }
+    header { background:rgba(255,255,255,0.96); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
+    .nav-wrap { max-width:1100px; margin:0 auto; padding:13px 20px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+    .logo { font-size:1.15rem; font-weight:800; color:var(--primary); display:flex; flex-direction:column; line-height:1.2; }
+    .logo span { font-size:0.72rem; font-weight:600; color:var(--muted); }
+    .nav-links { display:flex; gap:8px; }
+    .btn-nav { padding:8px 13px; border-radius:8px; font-weight:700; font-size:0.86rem; }
+    .btn-home { background:#e2e8f0; color:var(--text); }
+    .btn-call { background:var(--primary); color:#fff; }
+    .sub-hero { background:linear-gradient(135deg,var(--primary-dark),var(--primary)); color:#fff; padding:42px 20px; }
+    .sub-hero-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1.15fr 1fr; gap:26px; align-items:center; }
+    .cat-badge { display:inline-block; background:rgba(255,255,255,0.16); padding:5px 12px; border-radius:999px; font-size:0.8rem; font-weight:700; margin-bottom:12px; }
+    .sub-hero h1 { font-size:1.85rem; font-weight:800; line-height:1.32; margin-bottom:12px; word-break:keep-all; }
+    .sub-hero p { color:#e2e8f0; font-size:0.97rem; margin-bottom:22px; word-break:keep-all; }
+    .hero-btns { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn-main { background:var(--emerald); color:#fff; padding:12px 18px; border-radius:10px; font-weight:800; font-size:0.92rem; }
+    .btn-kakao { background:var(--kakao); color:#191919; padding:12px 18px; border-radius:10px; font-weight:800; font-size:0.92rem; }
+    .hero-img-box { border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.2); aspect-ratio:4/3; }
+    .hero-img-box img { width:100%; height:100%; object-fit:cover; display:block; }
+    .container { max-width:1100px; margin:0 auto; padding:36px 20px; }
+    .card-box { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; margin-bottom:24px; }
+    .sec-title { font-size:1.3rem; font-weight:800; color:var(--primary-dark); margin-bottom:14px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+    .info-item { background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:18px; }
+    .info-item strong { display:block; font-size:1.02rem; color:var(--primary); margin-bottom:6px; }
+    .info-item p { font-size:0.9rem; color:var(--muted); word-break:keep-all; }
+    .photo-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+    .photo-card { border:1px solid var(--border); border-radius:12px; overflow:hidden; background:#f8fafc; }
+    .photo-card img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
+    .photo-cap { padding:12px 14px; font-size:0.88rem; font-weight:700; color:var(--primary-dark); }
+    .step-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .step-card { border:1px solid var(--border); border-radius:12px; padding:18px; background:#fff; }
+    .step-num { display:inline-block; background:#e0f2fe; color:#0284c7; font-weight:800; font-size:0.78rem; padding:3px 9px; border-radius:6px; margin-bottom:8px; }
+    .step-card h3 { font-size:1rem; font-weight:800; margin-bottom:6px; }
+    .step-card p { font-size:0.87rem; color:var(--muted); word-break:keep-all; }
+    .other-nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .other-chip { padding:8px 13px; background:#f8fafc; border:1px solid var(--border); border-radius:8px; font-size:0.85rem; font-weight:700; }
+    .other-chip:hover { background:#e0f2fe; border-color:#0284c7; color:#0369a1; }
+    footer { background:#0f172a; color:#cbd5e1; padding:34px 20px; font-size:0.85rem; }
+    .footer-inner { max-width:1100px; margin:0 auto; line-height:1.85; }
+    .footer-inner strong { color:#fff; }
+    .floating-bar { position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); display:flex; padding:10px 14px; gap:8px; z-index:200; }
+    .floating-bar a { flex:1; text-align:center; padding:12px 6px; border-radius:10px; font-weight:800; font-size:0.88rem; }
+    .f-tel { background:var(--primary); color:#fff; }
+    .f-sms { background:var(--emerald); color:#fff; }
+    .f-kakao { background:var(--kakao); color:#191919; }
+    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } }
+    @media (min-width:768px) { .floating-bar { display:none; } body { padding-bottom:0; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav-wrap">
+    <a href="./index.html" class="logo">(주)케이씨종합환경<span>KC Integrated Environmental Solutions · 김포종합환경</span></a>
+    <div class="nav-links">
+      <a href="./index.html" class="btn-nav btn-home">전체 분야</a>
+      <a href="tel:1877-2981" class="btn-nav btn-call">1877-2981</a>
+    </div>
+  </div>
+</header>
+
+<section class="sub-hero">
+  <div class="sub-hero-inner">
+    <div>
+      <span class="cat-badge">CATEGORY 02 · 공조기 청소</span>
+      <h1>공조기(AHU)·덕트·필터 세정 및 실내 공기질 위생 관리</h1>
+      <p>건물과 상업시설의 공조기 내부 코일과 드레인 팬, 덕트 라인에 쌓인 먼지와 슬라임을 제거해 공기 흐름과 위생 상태를 함께 개선합니다.</p>
+      <div class="hero-btns">
+        <a href="tel:1877-2981" class="btn-main">대표상담 1877-2981</a>
+        <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="btn-kakao">카카오톡 1:1 상담</a>
+      </div>
+    </div>
+    <div class="hero-img-box">
+      <img src="./공조기청소.png" alt="공조기 내부 코일 세척 작업 현장" />
+    </div>
+  </div>
+</section>
+
+<main class="container">
+  <div class="card-box">
+    <h2 class="sec-title">주요 청소 대상 및 관리 범위</h2>
+    <div class="grid-2">
+      <div class="info-item">
+        <strong>공조기(AHU) 내부 코일·드레인 팬 세정</strong>
+        <p>열교환 코일 핀 사이 오염물과 드레인 팬 슬라임을 세정·살균하여 냄새 발생과 배수 트러블을 줄입니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>급·배기 덕트 라인 및 디퓨저 케어</strong>
+        <p>장기간 축적된 덕트 내부 분진과 천장 급·배기구 주변 먼지를 제거해 쾌적한 실내 급기를 돕습니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>프리필터·미디엄필터 세척 및 교체</strong>
+        <p>오염도가 높아진 필터 상태를 점검하고 세정 또는 교체로 풍량 저하와 장비 부하를 완화합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>상가·병원·사무빌딩·공장 정기 관리</strong>
+        <p>운영 시간과 건물 여건에 맞춰 단발 세척부터 분기·반기별 정기 위생 관리까지 진행합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">현장 시공 사례 (4컷 갤러리)</h2>
+    <div class="photo-grid">
+      <div class="photo-card">
+        <img src="./ahu1.jpg" onerror="this.src='./공조기청소.png'" alt="공조기 내부 오염 진단 1" />
+        <div class="photo-cap">01. 공조기(AHU) 내부 코일·드레인 팬 오염 상태 점검</div>
+      </div>
+      <div class="photo-card">
+        <img src="./공조기청소.png" alt="공조기 내부 코일 세정 작업 2" />
+        <div class="photo-cap">02. 열교환 코일 핀 브러싱 및 내부 세정 작업</div>
+      </div>
+      <div class="photo-card">
+        <img src="./ahu3.jpg" onerror="this.src='./공조기청소.png'" alt="덕트 및 필터 위생 케어 3" />
+        <div class="photo-cap">03. 덕트 라인 분진 제거 및 필터 세척·정비</div>
+      </div>
+      <div class="photo-card">
+        <img src="./ahu4.jpg" onerror="this.src='./공조기청소.png'" alt="공조기 시운전 및 정리 완료 4" />
+        <div class="photo-cap">04. 드레인 배수 확인, 살균 마무리 및 시운전</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">공조기 청소 진행 절차</h2>
+    <div class="step-grid">
+      <div class="step-card">
+        <span class="step-num">STEP 01</span>
+        <h3>설비 점검 및 전원 차단</h3>
+        <p>기계실 및 공조기 상태를 확인하고 안전을 위해 전원 차단과 주변 보양을 진행합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 02</span>
+        <h3>필터·점검구 개방 및 오염 제거</h3>
+        <p>필터와 점검 패널을 열고 코일, 송풍부, 드레인 팬 주변의 찌든 먼지와 오염물을 제거합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 03</span>
+        <h3>세정·헹굼 및 살균 케어</h3>
+        <p>코일 핀 변형을 최소화하면서 세정·헹굼과 살균 관리를 진행하고 오수를 정리합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 04</span>
+        <h3>조립 및 정상 가동 확인</h3>
+        <p>부품 장착 및 필터 정리 후 공조기를 시운전해 풍량과 배수 상태를 최종 점검합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">다른 시공 분야 바로가기</h2>
+    <div class="other-nav">
+      <a href="./odor.html" class="other-chip">01. 냄새제거·새집증후군</a>
+      <a href="./ac.html" class="other-chip">03. 냉난방·설비 클리닝</a>
+      <a href="./high-pressure.html" class="other-chip">04. 특수·고압세척</a>
+      <a href="./disaster.html" class="other-chip">05. 재해·화재복구</a>
+      <a href="./industrial.html" class="other-chip">06. 산업·공장 위생청소</a>
+      <a href="./coating.html" class="other-chip">07. 바닥 에폭시·코팅</a>
+      <a href="./office-carpet.html" class="other-chip">08. 사무실·카페트 시공 및 관리</a>
+      <a href="./restoration.html" class="other-chip">09. 쓰레기집·원상복구</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <strong>(주)케이씨종합환경 (KC Integrated Environmental Solutions) · 김포종합환경</strong><br />
+    본사 주소: 경기도 김포시 김포한강9로 95, 303-744호 | 서울지사: 서울특별시 강서구<br />
+    대표번호: 1877-2981 | 직통상담: 010-8570-8222 | 팩스: 0504-220-8222 | 이메일: ckm5699@naver.com<br />
+    카카오톡 상담: http://pf.kakao.com/_xfxojDG/chat (@김포종합환경) | 공식 블로그: https://blog.naver.com/ckm5699<br />
+    보증보험: 삼성화재 영업배상책임보험 10억원 가입 업체
+  </div>
+</footer>
+
+<div class="floating-bar">
+  <a href="tel:1877-2981" class="f-tel">전화상담</a>
+  <a href="sms:010-8570-8222?body=[공조기청소문의] 지역/건물유형/대수: " class="f-sms">문자견적</a>
+  <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="f-kakao">카톡상담</a>
+</div>
+</body>
+</html>
