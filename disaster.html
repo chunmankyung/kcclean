@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>화재·그을음·누수 침수 피해 복구 클리닝 | (주)케이씨종합환경</title>
+  <meta name="description" content="서울·경기·인천 전지역 출장. 화재 그을음·탄내 제거, 누수·침수 후 잔수 제거, 건조 진단 및 곰팡이·악취 방지 복구 클리닝." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <style>
+    :root { --primary:#0f3d68; --primary-dark:#08233d; --accent:#0ea5e9; --emerald:#10b981; --kakao:#fee500; --bg:#f1f5f9; --card:#fff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Malgun Gothic",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding-bottom:78px; }
+    a { text-decoration:none; color:inherit; }
+    header { background:rgba(255,255,255,0.96); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
+    .nav-wrap { max-width:1100px; margin:0 auto; padding:13px 20px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+    .logo { font-size:1.15rem; font-weight:800; color:var(--primary); display:flex; flex-direction:column; line-height:1.2; }
+    .logo span { font-size:0.72rem; font-weight:600; color:var(--muted); }
+    .nav-links { display:flex; gap:8px; }
+    .btn-nav { padding:8px 13px; border-radius:8px; font-weight:700; font-size:0.86rem; }
+    .btn-home { background:#e2e8f0; color:var(--text); }
+    .btn-call { background:var(--primary); color:#fff; }
+    .sub-hero { background:linear-gradient(135deg,var(--primary-dark),var(--primary)); color:#fff; padding:42px 20px; }
+    .sub-hero-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1.15fr 1fr; gap:26px; align-items:center; }
+    .cat-badge { display:inline-block; background:rgba(255,255,255,0.16); padding:5px 12px; border-radius:999px; font-size:0.8rem; font-weight:700; margin-bottom:12px; }
+    .sub-hero h1 { font-size:1.85rem; font-weight:800; line-height:1.32; margin-bottom:12px; word-break:keep-all; }
+    .sub-hero p { color:#e2e8f0; font-size:0.97rem; margin-bottom:22px; word-break:keep-all; }
+    .hero-btns { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn-main { background:var(--emerald); color:#fff; padding:12px 18px; border-radius:10px; font-weight:800; font-size:0.92rem; }
+    .btn-kakao { background:var(--kakao); color:#191919; padding:12px 18px; border-radius:10px; font-weight:800; font-size:0.92rem; }
+    .hero-img-box { border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.2); aspect-ratio:4/3; }
+    .hero-img-box img { width:100%; height:100%; object-fit:cover; display:block; }
+    .container { max-width:1100px; margin:0 auto; padding:36px 20px; }
+    .card-box { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; margin-bottom:24px; }
+    .sec-title { font-size:1.3rem; font-weight:800; color:var(--primary-dark); margin-bottom:14px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+    .info-item { background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:18px; }
+    .info-item strong { display:block; font-size:1.02rem; color:var(--primary); margin-bottom:6px; }
+    .info-item p { font-size:0.9rem; color:var(--muted); word-break:keep-all; }
+    .step-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .step-card { border:1px solid var(--border); border-radius:12px; padding:18px; background:#fff; }
+    .step-num { display:inline-block; background:#e0f2fe; color:#0284c7; font-weight:800; font-size:0.78rem; padding:3px 9px; border-radius:6px; margin-bottom:8px; }
+    .step-card h3 { font-size:1rem; font-weight:800; margin-bottom:6px; }
+    .step-card p { font-size:0.87rem; color:var(--muted); word-break:keep-all; }
+    .other-nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .other-chip { padding:8px 13px; background:#f8fafc; border:1px solid var(--border); border-radius:8px; font-size:0.85rem; font-weight:700; }
+    .other-chip:hover { background:#e0f2fe; border-color:#0284c7; color:#0369a1; }
+    footer { background:#0f172a; color:#cbd5e1; padding:34px 20px; font-size:0.85rem; }
+    .footer-inner { max-width:1100px; margin:0 auto; line-height:1.85; }
+    .footer-inner strong { color:#fff; }
+    .floating-bar { position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); display:flex; padding:10px 14px; gap:8px; z-index:200; }
+    .floating-bar a { flex:1; text-align:center; padding:12px 6px; border-radius:10px; font-weight:800; font-size:0.88rem; }
+    .f-tel { background:var(--primary); color:#fff; }
+    .f-sms { background:var(--emerald); color:#fff; }
+    .f-kakao { background:var(--kakao); color:#191919; }
+    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } }
+    @media (min-width:768px) { .floating-bar { display:none; } body { padding-bottom:0; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav-wrap">
+    <a href="./index.html" class="logo">(주)케이씨종합환경<span>KC Integrated Environmental Solutions · 김포종합환경</span></a>
+    <div class="nav-links">
+      <a href="./index.html" class="btn-nav btn-home">전체 분야</a>
+      <a href="tel:1877-2981" class="btn-nav btn-call">1877-2981</a>
+    </div>
+  </div>
+</header>
+
+<section class="sub-hero">
+  <div class="sub-hero-inner">
+    <div>
+      <span class="cat-badge">CATEGORY 05 · 재해복구 클리닝</span>
+      <h1>화재 그을음·탄내 제거 및 누수·침수 피해 복구 클리닝</h1>
+      <p>예기치 못한 화재나 누수·침수 사고 후에는 신속하고 정확한 잔재 제거와 수분·악취 관리가 중요합니다. 현장 상태에 맞춰 단계별로 복구 작업을 진행합니다.</p>
+      <div class="hero-btns">
+        <a href="tel:1877-2981" class="btn-main">대표상담 1877-2981</a>
+        <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="btn-kakao">카카오톡 1:1 상담</a>
+      </div>
+    </div>
+    <div class="hero-img-box">
+      <img src="./화재청소.png" alt="화재 그을음 및 재해 복구 청소 현장" />
+    </div>
+  </div>
+</section>
+
+<main class="container">
+  <div class="card-box">
+    <h2 class="sec-title">주요 재해·사고 복구 대상</h2>
+    <div class="grid-2">
+      <div class="info-item">
+        <strong>화재·연기 피해 현장 그을음 및 탄내 제거</strong>
+        <p>벽면·천장·설비·구조물에 남은 검댕과 연기 잔류물을 세정하고 공간에 배어든 매캐한 탄내를 탈취합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>누수·배관 파열·침수 후 잔수 제거</strong>
+        <p>바닥·장판 아래 및 저지대에 고인 물을 습식 장비로 회수하고, 비파괴 수분 측정기로 잔류 습기를 확인합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>습기·곰팡이 번식 방지 및 실내 환경 정리</strong>
+        <p>누수·침수 후 방치되기 쉬운 곰팡이 포자 증식과 불쾌한 냄새를 예방하도록 환기·건조·위생 처리를 진행합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>보험 청구용 현장 증빙 사진 및 리포트 지원</strong>
+        <p>화재·누수 배상 및 보험 처리 시 참고하실 수 있도록 시공 전·후 현장 사진과 진행 내역을 정리해 드립니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">복구 클리닝 진행 절차</h2>
+    <div class="step-grid">
+      <div class="step-card">
+        <span class="step-num">STEP 01</span>
+        <h3>피해 범위 및 수분·오염 진단</h3>
+        <p>그을음 확산 범위, 침수 구역, 비파괴 수분 수치를 점검하고 작업 우선순위를 정합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 02</span>
+        <h3>잔수 회수 및 오염 잔재 제거</h3>
+        <p>고인 물과 탄화 잔재, 오염물을 수거·제거해 2차 손상과 악취 확산을 막습니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 03</span>
+        <h3>정밀 세정 및 공간 탈취 시공</h3>
+        <p>오염 부위 표면 세정과 공간 탈취 장비를 병행 가동해 쾌적한 실내 환경을 회복합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 04</span>
+        <h3>건조 확인 및 사후 관리 안내</h3>
+        <p>수분 상태와 냄새 잔여 여부를 확인한 뒤 인테리어 복구 또는 입주 전 관리 팁을 안내합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">다른 시공 분야 바로가기</h2>
+    <div class="other-nav">
+      <a href="./odor.html" class="other-chip">01. 냄새제거·새집증후군</a>
+      <a href="./general.html" class="other-chip">02. 종합·정기·쇼파클리닝</a>
+      <a href="./ac.html" class="other-chip">03. 시스템에어컨·공조기</a>
+      <a href="./high-pressure.html" class="other-chip">04. 특수·고압세척</a>
+      <a href="./industrial.html" class="other-chip">06. 산업·공장 위생청소</a>
+      <a href="./coating.html" class="other-chip">07. 바닥 에폭시·코팅</a>
+      <a href="./office-carpet.html" class="other-chip">08. 사무실·카페트 관리</a>
+      <a href="./restoration.html" class="other-chip">09. 쓰레기집·원상복구</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <strong>(주)케이씨종합환경 (KC Integrated Environmental Solutions) · 김포종합환경</strong><br />
+    본사 주소: 경기도 김포시 김포한강9로 95, 303-744호 | 서울지사: 서울특별시 강서구<br />
+    대표번호: 1877-2981 | 직통상담: 010-8570-8222 | 팩스: 0504-220-8222 | 이메일: ckm5699@naver.com<br />
+    카카오톡 상담: http://pf.kakao.com/_xfxojDG/chat (@김포종합환경) | 공식 블로그: https://blog.naver.com/ckm5699<br />
+    보증보험: 삼성화재 영업배상책임보험 10억원 가입 업체
+  </div>
+</footer>
+
+<div class="floating-bar">
+  <a href="tel:1877-2981" class="f-tel">전화상담</a>
+  <a href="sms:010-8570-8222?body=[재해·화재복구문의] 지역/피해유형/현장상황: " class="f-sms">문자견적</a>
+  <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="f-kakao">카톡상담</a>
+</div>
+</body>
+</html>
