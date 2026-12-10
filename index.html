@@ -6,7 +6,8 @@
   <title id="meta-title">(주)케이씨종합환경 | 서울·경기·인천 냄새제거·특수청소·에어컨·페인트 전문</title>
   <meta id="meta-desc" name="description" content="서울·경기·인천 전지역 출장 시공. 냄새제거·담배 쩐내·새집증후군, 쇼파·카페트 습식클리닝, 에어컨 분해세척, 특수·고압청소, 재해복구, 바닥코팅·줄눈·페인트 도장 전문 (주)케이씨종합환경." />
   <link rel="icon" type="image/png" href="./favicon.png" />
-  <link rel="apple-touch-icon" href="./favicon.png" /> <style>
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <style>
     :root {
       --primary: #0f3d68;
       --primary-dark: #08233d;
@@ -324,6 +325,11 @@
       margin-bottom: 14px;
       word-break: keep-all;
     }
+    .service-footer {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
     .service-tags {
       display: flex;
       flex-wrap: wrap;
@@ -337,6 +343,11 @@
       padding: 3px 8px;
       border-radius: 6px;
       font-weight: 600;
+    }
+    .detail-link-text {
+      font-size: 0.85rem;
+      font-weight: 800;
+      color: var(--primary);
     }
 
     .gallery-grid {
@@ -475,7 +486,7 @@
 
 <header>
   <div class="nav-wrap">
-    <a href="/" class="logo">
+    <a href="./index.html" class="logo">
       (주)케이씨종합환경
       <span>KC Integrated Environmental Solutions · 김포종합환경</span>
     </a>
@@ -511,12 +522,16 @@
         <div class="hero-photo-caption" id="hero-caption">사무실 카페트 습식 및 환경 클리닝 시공</div>
       </div>
       <div class="hero-photo-card">
-        <img src="./시스템에어컨.png" alt="천장형 시스템 에어컨 분해 세척" />
-        <div class="hero-photo-caption">시스템 에어컨 분해 세척</div>
+        <a href="./ac.html">
+          <img src="./시스템에어컨.png" alt="천장형 시스템 에어컨 분해 세척" />
+          <div class="hero-photo-caption">시스템 에어컨 분해 세척</div>
+        </a>
       </div>
       <div class="hero-photo-card">
-        <img src="./바닥에폭시코팅.png" alt="상업·공장 바닥 에폭시 코팅" />
-        <div class="hero-photo-caption">바닥 에폭시 코팅 시공</div>
+        <a href="./coating.html">
+          <img src="./바닥에폭시코팅.png" alt="상업·공장 바닥 에폭시 코팅" />
+          <div class="hero-photo-caption">바닥 에폭시 코팅 시공</div>
+        </a>
       </div>
     </div>
   </div>
@@ -542,7 +557,7 @@
   <div class="section-head">
     <div>
       <h2 class="section-title">9대 전문 시공 분야</h2>
-      <p class="section-sub">카드를 클릭하면 해당 분야 사진과 맞춤 문구로 상단 배너가 갱신됩니다.</p>
+      <p class="section-sub">카드를 클릭하면 해당 시공 분야 상세페이지로 이동합니다.</p>
     </div>
   </div>
 
@@ -631,6 +646,7 @@
   const services = [
     {
       num: "01",
+      href: "./odor.html",
       file: "담배냄새제거.png",
       title: "냄새제거 · 새집증후군",
       desc: "묵은 담배 쩐내, 생활·화재 악취, 하수구 냄새 진단 및 제거, 신축·인테리어 후 새집증후군 유해물질 저감 시공.",
@@ -638,6 +654,7 @@
     },
     {
       num: "02",
+      href: "./general.html",
       file: "쇼파습식클리닝.png",
       title: "종합 · 정기 청소",
       desc: "상가·사무실 정기 관리, 건물 공용부 관리, 쇼파·카페트 습식 클리닝 및 위생 세척.",
@@ -645,6 +662,7 @@
     },
     {
       num: "03",
+      href: "./ac.html",
       file: "시스템에어컨.png",
       title: "냉난방 · 설비 클리닝",
       desc: "벽걸이·스탠드 및 천장형 1way·4way 시스템에어컨 분해 세척, 공조기·팬코일 위생 관리.",
@@ -652,6 +670,7 @@
     },
     {
       num: "04",
+      href: "./high-pressure.html",
       file: "고압세척.png",
       title: "특수 · 고압 청소",
       desc: "건물 외벽·주차장 고압세척, 찌든 기름때 세척, 쓰레기집 정리 등 특수 현장 복원 청소.",
@@ -659,6 +678,7 @@
     },
     {
       num: "05",
+      href: "./disaster.html",
       file: "화재청소.png",
       title: "재해복구 클리닝",
       desc: "화재 그을음·탄내 제거 및 복구, 배관 누수·침수 피해 오염 제거 및 건조 작업.",
@@ -666,6 +686,7 @@
     },
     {
       num: "06",
+      href: "./industrial.html",
       file: "바닥청소.png",
       title: "산업 · 공장 위생 청소",
       desc: "공장·상가 바닥 세척, 설비 주변 오염 제거, 산업·업무 공간 위생 관리.",
@@ -673,6 +694,7 @@
     },
     {
       num: "07",
+      href: "./coating.html",
       file: "바닥에폭시코팅.png",
       title: "바닥 코팅 · 시공",
       desc: "상가·창고·주차장 에폭시·우레탄 바닥 시공, 데코타일·대리석·테라조 바닥 관리.",
@@ -680,6 +702,7 @@
     },
     {
       num: "08",
+      href: "./office-carpet.html",
       file: "사무실카페트시공.png",
       title: "사무실 · 카페트 시공 및 관리",
       desc: "사무실·업무공간 카페트 클리닝 및 바닥 환경 정비, 결로·오염 예방 관리.",
@@ -687,6 +710,7 @@
     },
     {
       num: "09",
+      href: "./restoration.html",
       file: "쓰레기집청소.png",
       title: "특수 현장 정리 · 원상복구",
       desc: "장기간 방치된 실내·쓰레기집 정리 및 폐기물 반출 후 실내 클리닝과 원상복구 연계.",
@@ -716,14 +740,6 @@
     metaTitle.textContent = `${currentDistrict} ${svcText} | (주)케이씨종합환경`;
   }
 
-  function setHeroPhoto(fileName, captionText) {
-    const heroImg = document.getElementById("hero-img");
-    const heroCap = document.getElementById("hero-caption");
-    heroImg.src = imgPath(fileName);
-    heroImg.alt = captionText;
-    heroCap.textContent = captionText;
-  }
-
   function selectArea(areaName) {
     document.querySelectorAll(".tab-btn").forEach(btn => {
       btn.classList.toggle("active", btn.textContent.startsWith(areaName));
@@ -748,7 +764,8 @@
     const grid = document.getElementById("service-grid");
     grid.innerHTML = "";
     services.forEach(s => {
-      const card = document.createElement("div");
+      const card = document.createElement("a");
+      card.href = s.href;
       card.className = "service-card";
       card.innerHTML = `
         <div class="service-thumb">
@@ -760,15 +777,12 @@
             <h3>${s.title}</h3>
             <p>${s.desc}</p>
           </div>
-          <div class="service-tags">${s.tags.map(t => `<span>#${t}</span>`).join("")}</div>
+          <div class="service-footer">
+            <div class="service-tags">${s.tags.map(t => `<span>#${t}</span>`).join("")}</div>
+            <span class="detail-link-text">상세페이지 보기 →</span>
+          </div>
         </div>
       `;
-      card.onclick = () => {
-        currentService = s.title;
-        updateHero();
-        setHeroPhoto(s.file, s.title);
-        window.scrollTo({ top: 0, behavior: "smooth" });
-      };
       grid.appendChild(card);
     });
   }
