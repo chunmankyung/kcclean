@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>에폭시·우레탄·바닥 코팅 및 광택 관리 | (주)케이씨종합환경</title>
+  <meta name="description" content="서울·경기·인천 전지역 출장. 상가·사무실·매장·복도 바닥 코팅, 왁스 및 광택 관리, 에폭시·우레탄 바닥 보수 및 표면 보호 시공." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <style>
+    :root { --primary:#0f3d68; --primary-dark:#08233d; --accent:#0ea5e9; --emerald:#10b981; --kakao:#fee500; --bg:#f1f5f9; --card:#fff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Malgun Gothic",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding-bottom:78px; }
+    a { text-decoration:none; color:inherit; }
+    header { background:rgba(255,255,255,0.96); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
+    .nav-wrap { max-width:1100px; margin:0 auto; padding:13px 20px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+    .logo { font-size:1.15rem; font-weight:800; color:var(--primary); display:flex; flex-direction:column; line-height:1.2; }
+    .logo span { font-size:0.72rem; font-weight:600; color:var(--muted); }
+    .nav-links { display:flex; gap:8px; }
+    .btn-nav { padding:8px 13px; border-radius:8px; font-weight:700; font-size:0.86rem; }
+    .btn-home { background:#e2e8f0; color:var(--text); }
+    .btn-call { background:var(--primary); color:#fff; }
+    .sub-hero { background:linear-gradient(135deg,var(--primary-dark),var(--primary)); color:#fff; padding:42px 20px; }
+    .sub-hero-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1.15fr 1fr; gap:26px; align-items:center; }
+    .cat-badge { display:inline-block; background:rgba(255,255,255,0.16); padding:5px 12px; border-radius:999px; font-size:0.8rem; font-weight:700; margin-bottom:12px; }
+    .sub-hero h1 { font-size:1.85rem; font-weight:800; line-height:1.32; margin-bottom:12px; word-break:keep-all; }
+    .sub-hero p { color:#e2e8f0; font-size:0.97rem; margin-bottom:22px; word-break:keep-all; }
+    .hero-btns { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn-main { background:var(--emerald); color:#fff; padding:12px 18px; border-radius:10px; font-weight:800; font-size:0.92rem; }
+    .btn-kakao { background:var(--kakao); color:#191919; padding:12px 18px; border-radius:10px; font-weight:800; font-size:0.92rem; }
+    .hero-img-box { border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.2); aspect-ratio:4/3; }
+    .hero-img-box img { width:100%; height:100%; object-fit:cover; display:block; }
+    .container { max-width:1100px; margin:0 auto; padding:36px 20px; }
+    .card-box { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; margin-bottom:24px; }
+    .sec-title { font-size:1.3rem; font-weight:800; color:var(--primary-dark); margin-bottom:14px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+    .info-item { background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:18px; }
+    .info-item strong { display:block; font-size:1.02rem; color:var(--primary); margin-bottom:6px; }
+    .info-item p { font-size:0.9rem; color:var(--muted); word-break:keep-all; }
+    .step-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .step-card { border:1px solid var(--border); border-radius:12px; padding:18px; background:#fff; }
+    .step-num { display:inline-block; background:#e0f2fe; color:#0284c7; font-weight:800; font-size:0.78rem; padding:3px 9px; border-radius:6px; margin-bottom:8px; }
+    .step-card h3 { font-size:1rem; font-weight:800; margin-bottom:6px; }
+    .step-card p { font-size:0.87rem; color:var(--muted); word-break:keep-all; }
+    .other-nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .other-chip { padding:8px 13px; background:#f8fafc; border:1px solid var(--border); border-radius:8px; font-size:0.85rem; font-weight:700; }
+    .other-chip:hover { background:#e0f2fe; border-color:#0284c7; color:#0369a1; }
+    footer { background:#0f172a; color:#cbd5e1; padding:34px 20px; font-size:0.85rem; }
+    .footer-inner { max-width:1100px; margin:0 auto; line-height:1.85; }
+    .footer-inner strong { color:#fff; }
+    .floating-bar { position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); display:flex; padding:10px 14px; gap:8px; z-index:200; }
+    .floating-bar a { flex:1; text-align:center; padding:12px 6px; border-radius:10px; font-weight:800; font-size:0.88rem; }
+    .f-tel { background:var(--primary); color:#fff; }
+    .f-sms { background:var(--emerald); color:#fff; }
+    .f-kakao { background:var(--kakao); color:#191919; }
+    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } }
+    @media (min-width:768px) { .floating-bar { display:none; } body { padding-bottom:0; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav-wrap">
+    <a href="./index.html" class="logo">(주)케이씨종합환경<span>KC Integrated Environmental Solutions · 김포종합환경</span></a>
+    <div class="nav-links">
+      <a href="./index.html" class="btn-nav btn-home">전체 분야</a>
+      <a href="tel:1877-2981" class="btn-nav btn-call">1877-2981</a>
+    </div>
+  </div>
+</header>
+
+<section class="sub-hero">
+  <div class="sub-hero-inner">
+    <div>
+      <span class="cat-badge">CATEGORY 07 · 바닥 코팅 · 시공</span>
+      <h1>에폭시·바닥 보호 코팅 및 광택 복원 시공</h1>
+      <p>긁힘과 오염, 변색으로 광택을 잃은 바닥을 박리·연마·세정한 뒤 보호 코팅과 광택 공정을 적용해 내구성과 관리 편의성을 높입니다.</p>
+      <div class="hero-btns">
+        <a href="tel:1877-2981" class="btn-main">대표상담 1877-2981</a>
+        <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="btn-kakao">카카오톡 1:1 상담</a>
+      </div>
+    </div>
+    <div class="hero-img-box">
+      <img src="./바닥에폭시코팅.png" alt="바닥 에폭시 및 보호 코팅 시공" />
+    </div>
+  </div>
+</section>
+
+<main class="container">
+  <div class="card-box">
+    <h2 class="sec-title">주요 바닥 코팅 및 관리 분야</h2>
+    <div class="grid-2">
+      <div class="info-item">
+        <strong>에폭시·콘크리트 바닥 표면 보수 및 코팅</strong>
+        <p>상가, 매장, 작업장, 창고 바닥의 마모와 오염을 정리하고 재질에 맞는 코팅으로 먼지 발생과 얼룩 스며듦을 줄입니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>데코타일·디럭스타일·석재 왁스 코팅</strong>
+        <p>기존 왁스 박리 및 세정 후 보호 코팅제를 도포해 스크래치를 예방하고 은은하고 깔끔한 광택을 유지합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>부분 손상 보수 및 재코팅</strong>
+        <p>출입구·이동 동선 등 마모가 심한 구역의 상태를 점검하고 현장 여건에 맞춘 보수·재코팅 방안을 제안합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>양생 시간 및 동선 관리 안내</strong>
+        <p>코팅 종류에 따른 건조·양생 시간을 명확히 안내해 작업 후 바닥 들뜸이나 자국 발생을 최소화합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">바닥 코팅 시공 절차</h2>
+    <div class="step-grid">
+      <div class="step-card">
+        <span class="step-num">STEP 01</span>
+        <h3>바닥 자재 및 기존 코팅 상태 진단</h3>
+        <p>바닥 재질, 박리·들뜸 여부, 유분·수분 상태를 확인하고 시공 범위를 확정합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 02</span>
+        <h3>박리·연마 및 기초 세정</h3>
+        <p>노후 코팅이나 오염층을 제거하고 먼지·기름기를 깨끗이 닦아 코팅 밀착력을 높입니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 03</span>
+        <h3>코팅제 균일 도포 및 마감</h3>
+        <p>전용 도포 장비로 얼룩이나 줄무늬가 생기지 않도록 균일하게 코팅을 진행합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 04</span>
+        <h3>양생 안내 및 최종 검수</h3>
+        <p>마감 상태를 함께 확인하고 보행·장비 이동 가능 시점과 평소 청소 요령을 안내합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">다른 시공 분야 바로가기</h2>
+    <div class="other-nav">
+      <a href="./odor.html" class="other-chip">01. 냄새제거·새집증후군</a>
+      <a href="./general.html" class="other-chip">02. 종합·정기·쇼파클리닝</a>
+      <a href="./ac.html" class="other-chip">03. 시스템에어컨·공조기</a>
+      <a href="./high-pressure.html" class="other-chip">04. 특수·고압세척</a>
+      <a href="./disaster.html" class="other-chip">05. 재해·화재복구</a>
+      <a href="./industrial.html" class="other-chip">06. 산업·공장 위생청소</a>
+      <a href="./office-carpet.html" class="other-chip">08. 사무실·카페트 관리</a>
+      <a href="./restoration.html" class="other-chip">09. 쓰레기집·원상복구</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <strong>(주)케이씨종합환경 (KC Integrated Environmental Solutions) · 김포종합환경</strong><br />
+    본사 주소: 경기도 김포시 김포한강9로 95, 303-744호 | 서울지사: 서울특별시 강서구<br />
+    대표번호: 1877-2981 | 직통상담: 010-8570-8222 | 팩스: 0504-220-8222 | 이메일: ckm5699@naver.com<br />
+    카카오톡 상담: http://pf.kakao.com/_xfxojDG/chat (@김포종합환경) | 공식 블로그: https://blog.naver.com/ckm5699<br />
+    보증보험: 삼성화재 영업배상책임보험 10억원 가입 업체
+  </div>
+</footer>
+
+<div class="floating-bar">
+  <a href="tel:1877-2981" class="f-tel">전화상담</a>
+  <a href="sms:010-8570-8222?body=[바닥코팅문의] 지역/평수/바닥재질: " class="f-sms">문자견적</a>
+  <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="f-kakao">카톡상담</a>
+</div>
+</body>
+</html>
