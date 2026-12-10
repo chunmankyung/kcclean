@@ -61,16 +61,21 @@
       font-weight: 600;
       color: var(--muted);
     }
-    .nav-links { display: flex; gap: 8px; }
-    .btn-nav {
-      padding: 8px 13px;
-      border-radius: 8px;
-      font-weight: 700;
-      font-size: 0.86rem;
-    }
-    .btn-blog { background: #10b981; color: #fff; }
-    .btn-call { background: var(--primary); color: #fff; }
-
+    .nav-links {
+  display: flex;
+  gap: 6px;
+  flex-shrink: 0;
+}
+.btn-nav {
+  padding: 8px 11px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 0.82rem;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
     /* 히어로 섹션 */
     .hero {
       background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
@@ -528,6 +533,22 @@
       .hero-inner { grid-template-columns: 1fr; }
       .hero h1 { font-size: 1.65rem; }
     }
+    @media (max-width: 600px) {
+  .nav-wrap {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+  .logo {
+    font-size: 1rem;
+  }
+  .logo span {
+    font-size: 0.66rem;
+  }
+  .btn-nav {
+    padding: 7px 9px;
+    font-size: 0.76rem;
+  }
+}
     @media (min-width: 768px) {
       .floating-bar { display: none; }
       body { padding-bottom: 0; }
