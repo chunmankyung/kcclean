@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>(주)케이씨종합환경 | 서울·경기·인천 냄새제거·공조기·에어컨·특수청소·카페트 전문 시공</title>
+  <title>(주)케이씨종합환경 | 서울·경기·인천 냄새제거·공조기·에어컨·특수청소 종합환경 시공</title>
   <meta name="description" content="서울·경기·인천 전지역 출장. 악취·담배 쩐내 제거, 새집증후군, 공조기(AHU) 청소, 시스템에어컨·유니트쿨러·항온항습기 세척, 고압세척, 재해·화재복구, 공장청소, 바닥에폭시, 사무실카페트·의자·쇼파 클리닝, 원상복구 전문." />
   <link rel="canonical" href="https://www.kcclean.kr/" />
   <link rel="icon" type="image/png" href="./favicon.png" />
@@ -127,7 +127,7 @@
     .btn-sky { background: var(--accent); color: #fff; }
     .btn-yellow { background: var(--kakao); color: #191919; }
 
-    /* 히어로 오른쪽 4컷 쇼케이스 (사무실카페트 + 공조기청소 + 에어컨 + 바닥코팅) */
+    /* 히어로 오른쪽 4컷 쇼케이스 */
     .hero-showcase {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.16);
@@ -168,6 +168,9 @@
       max-width: 1160px;
       margin: 0 auto;
       padding: 36px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
     }
 
     /* 지역 선택 박스 */
@@ -176,7 +179,6 @@
       border: 1px solid var(--border);
       border-radius: 16px;
       padding: 24px;
-      margin-bottom: 34px;
     }
     .region-title {
       font-size: 1.2rem;
@@ -321,13 +323,130 @@
       color: var(--primary);
     }
 
+    /* 사진 상담 안내 배너 */
+    .photo-quote-box {
+      background: linear-gradient(135deg, #08233d, #0f3d68);
+      color: #fff;
+      border-radius: 18px;
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+    }
+    .photo-quote-text { max-width: 680px; }
+    .photo-quote-pill {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+    .photo-quote-box h2 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      word-break: keep-all;
+    }
+    .photo-quote-box p {
+      color: #e2e8f0;
+      font-size: 0.92rem;
+      word-break: keep-all;
+    }
+    .photo-quote-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* 작업 기준 4가지 */
+    .criteria-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+    }
+    .criteria-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+    .criteria-card {
+      background: #f8fafc;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px;
+    }
+    .criteria-num {
+      display: inline-block;
+      background: #e0f2fe;
+      color: #0284c7;
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    .criteria-card h3 {
+      font-size: 1.02rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 6px;
+    }
+    .criteria-card p {
+      font-size: 0.87rem;
+      color: var(--muted);
+      word-break: keep-all;
+    }
+
+    /* 자주 묻는 질문 (FAQ) */
+    .faq-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+    }
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    details.faq-item {
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: #f8fafc;
+      overflow: hidden;
+    }
+    details.faq-item[open] {
+      background: #fff;
+      border-color: #bae6fd;
+    }
+    details.faq-item summary {
+      padding: 15px 18px;
+      font-weight: 800;
+      font-size: 0.95rem;
+      color: var(--primary-dark);
+      cursor: pointer;
+      list-style: none;
+    }
+    details.faq-item summary::-webkit-details-marker { display: none; }
+    .faq-ans {
+      padding: 0 18px 16px;
+      font-size: 0.89rem;
+      color: var(--muted);
+      line-height: 1.65;
+      word-break: keep-all;
+    }
+
     /* 푸터 & 모바일 하단바 */
     footer {
       background: #0f172a;
       color: #cbd5e1;
       padding: 36px 20px;
       font-size: 0.85rem;
-      margin-top: 24px;
     }
     .footer-inner {
       max-width: 1160px;
@@ -441,7 +560,6 @@
     </div>
 
     <div class="service-grid">
-      <!-- 01 -->
       <a href="./odor.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 01</span>
@@ -460,7 +578,6 @@
         </div>
       </a>
 
-      <!-- 02 (공조기 청소로 교체) -->
       <a href="./ahu.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 02</span>
@@ -479,7 +596,6 @@
         </div>
       </a>
 
-      <!-- 03 (냉난방 · 특수 설비 클리닝) -->
       <a href="./ac.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 03</span>
@@ -498,7 +614,6 @@
         </div>
       </a>
 
-      <!-- 04 -->
       <a href="./high-pressure.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 04</span>
@@ -516,7 +631,6 @@
         </div>
       </a>
 
-      <!-- 05 -->
       <a href="./disaster.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 05</span>
@@ -534,7 +648,6 @@
         </div>
       </a>
 
-      <!-- 06 -->
       <a href="./industrial.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 06</span>
@@ -552,7 +665,6 @@
         </div>
       </a>
 
-      <!-- 07 -->
       <a href="./coating.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 07</span>
@@ -570,7 +682,6 @@
         </div>
       </a>
 
-      <!-- 08 (사무실 카페트 시공 및 관리 + 의자·쇼파·패브릭 통합) -->
       <a href="./office-carpet.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 08</span>
@@ -589,7 +700,6 @@
         </div>
       </a>
 
-      <!-- 09 -->
       <a href="./restoration.html" class="svc-card">
         <div class="svc-thumb">
           <span class="cat-pill">CATEGORY 09</span>
@@ -606,6 +716,76 @@
           <span class="svc-link">상세페이지 보기 →</span>
         </div>
       </a>
+    </div>
+  </section>
+
+  <!-- 현장 사진 간편 상담 섹션 -->
+  <section class="photo-quote-box">
+    <div class="photo-quote-text">
+      <span class="photo-quote-pill">현장 사진 간편 문의</span>
+      <h2>어떤 청소인지 고르기 어렵다면 현장 사진만 보내주세요</h2>
+      <p>오염 상태나 설비·공간 사진과 지역·면적만 남겨주셔도 시공 범위와 진행 방향을 먼저 안내해 드립니다. 사진이 없어도 전화·카톡·문자로 편하게 상담하실 수 있습니다.</p>
+    </div>
+    <div class="photo-quote-actions">
+      <a href="sms:010-8570-8222?body=[사진견적문의] 지역/분야/평수: " class="btn-hero btn-green">문자 사진문의</a>
+      <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="btn-hero btn-yellow">카톡 사진문의</a>
+      <a href="https://blog.naver.com/ckm5699" target="_blank" rel="noopener" class="btn-hero btn-sky">시공후기 보기</a>
+    </div>
+  </section>
+
+  <!-- 작업 기준 4가지 -->
+  <section class="criteria-box">
+    <div class="sec-head">
+      <h2>현장 시공 및 관리 기준</h2>
+      <p>주거 공간부터 상가·사무실·공장·건물 설비까지 같은 기준으로 진행합니다.</p>
+    </div>
+    <div class="criteria-grid">
+      <div class="criteria-card">
+        <span class="criteria-num">01 · 정직한 안내</span>
+        <h3>현장 상태 맞춤 범위 제안</h3>
+        <p>오염 정도와 공간·설비 조건을 확인한 뒤 꼭 필요한 작업 범위와 진행 방향을 먼저 안내합니다.</p>
+      </div>
+      <div class="criteria-card">
+        <span class="criteria-num">02 · 장비·공정</span>
+        <h3>맞춤형 장비와 전용 약품</h3>
+        <p>습식 익스트랙터, 고압세척기, 분무 장비, 바닥·설비 전용 공정을 현장 재질에 맞춰 적용합니다.</p>
+      </div>
+      <div class="criteria-card">
+        <span class="criteria-num">03 · 일정 조율</span>
+        <h3>신속한 상담 및 일정 협의</h3>
+        <p>영업장·사무실·건물 운영 일정에 맞춰 주간은 물론 야간·주말 시공 일정까지 조율합니다.</p>
+      </div>
+      <div class="criteria-card">
+        <span class="criteria-num">04 · 책임 마무리</span>
+        <h3>점검 및 사후 관리 안내</h3>
+        <p>작업 완료 후 오염 제거 및 작동·마무리 상태를 함께 확인하고 일상 유지관리 요령을 안내합니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 자주 묻는 질문 -->
+  <section class="faq-box">
+    <div class="sec-head">
+      <h2>자주 묻는 질문 (FAQ)</h2>
+      <p>출장 지역, 견적 문의, 시공 진행과 관련해 많이 묻는 내용입니다.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Q. 출장 가능 지역은 어디인가요?</summary>
+        <div class="faq-ans">김포 본사 및 서울 강서 지사를 중심으로 김포·서울·인천·경기 전지역 출장 시공을 진행하며, 현장 규모와 일정에 따라 협의 후 출장합니다.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Q. 현장 사진만 보내도 대략적인 안내를 받을 수 있나요?</summary>
+        <div class="faq-ans">네, 가능합니다. 카카오톡(@김포종합환경)이나 문자로 오염된 공간·설비 사진과 지역·평수(또는 대수)를 보내주시면 필요한 공정과 상담 방향을 먼저 안내해 드립니다.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Q. 상가·사무실·공장이나 공조기·에어컨 작업은 야간·주말도 되나요?</summary>
+        <div class="faq-ans">영업이나 업무에 지장이 없도록 야간·주말 일정 조율이 가능하며, 현장 조건과 물량에 따라 사전에 일정을 확정해 진행합니다.</div>
+      </details>
+      <details class="faq-item">
+        <summary>Q. 시공 중 주변 기기나 바닥·벽면 파손이 걱정되는데 보험이 되나요?</summary>
+        <div class="faq-ans">(주)케이씨종합환경은 삼성화재 영업배상책임보험 10억원에 가입되어 있으며, 작업 전 주변 보양과 안전 점검을 철저히 진행합니다.</div>
+      </details>
     </div>
   </section>
 </main>
