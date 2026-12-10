@@ -173,64 +173,6 @@
       gap: 34px;
     }
 
-    /* 지역 선택 박스 */
-    .region-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 24px;
-    }
-    .region-title {
-      font-size: 1.2rem;
-      font-weight: 800;
-      color: var(--primary-dark);
-      margin-bottom: 4px;
-    }
-    .region-sub {
-      font-size: 0.86rem;
-      color: var(--muted);
-      margin-bottom: 14px;
-    }
-    .region-tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }
-    .tab-btn {
-      padding: 8px 14px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #f8fafc;
-      font-weight: 700;
-      font-size: 0.86rem;
-      cursor: pointer;
-    }
-    .tab-btn.active {
-      background: var(--primary-dark);
-      color: #fff;
-      border-color: var(--primary-dark);
-    }
-    .district-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
-    .dist-chip {
-      padding: 6px 11px;
-      border-radius: 8px;
-      border: 1px solid var(--border);
-      background: #fff;
-      font-size: 0.82rem;
-      font-weight: 600;
-      cursor: pointer;
-    }
-    .dist-chip:hover, .dist-chip.active {
-      background: #e0f2fe;
-      border-color: #0284c7;
-      color: #0369a1;
-    }
-
     /* 9대 전문 시공 분야 섹션 */
     .sec-head { margin-bottom: 18px; }
     .sec-head h2 {
@@ -321,6 +263,64 @@
       font-size: 0.9rem;
       font-weight: 800;
       color: var(--primary);
+    }
+
+    /* 지역 선택 박스 */
+    .region-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    .region-title {
+      font-size: 1.2rem;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+    .region-sub {
+      font-size: 0.86rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+    }
+    .region-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .tab-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      font-weight: 700;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+    .tab-btn.active {
+      background: var(--primary-dark);
+      color: #fff;
+      border-color: var(--primary-dark);
+    }
+    .district-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .dist-chip {
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .dist-chip:hover, .dist-chip.active {
+      background: #e0f2fe;
+      border-color: #0284c7;
+      color: #0369a1;
     }
 
     /* 사진 상담 안내 배너 */
@@ -542,17 +542,7 @@
 </section>
 
 <main class="container">
-  <section class="region-box">
-    <h2 class="region-title">출장 시공 권역 선택 (서울 · 경기 · 인천 전지역)</h2>
-    <p class="region-sub">지역을 누르면 상단 대표 타이틀이 해당 지역 기준으로 변경됩니다.</p>
-    <div class="region-tabs">
-      <button type="button" class="tab-btn active" onclick="showRegion('seoul', this)">서울특별시 (25개 구)</button>
-      <button type="button" class="tab-btn" onclick="showRegion('gyeonggi', this)">경기도 (주요 시·군)</button>
-      <button type="button" class="tab-btn" onclick="showRegion('incheon', this)">인천광역시 (10개 군·구)</button>
-    </div>
-    <div id="districtList" class="district-list"></div>
-  </section>
-
+  <!-- 1. 9대 전문 시공 분야 (먼저 배치) -->
   <section>
     <div class="sec-head">
       <h2>9대 전문 시공 분야</h2>
@@ -719,7 +709,19 @@
     </div>
   </section>
 
-  <!-- 현장 사진 간편 상담 섹션 -->
+  <!-- 2. 출장 시공 권역 선택 (9대 분야 아래로 이동) -->
+  <section class="region-box">
+    <h2 class="region-title">출장 시공 권역 선택 (서울 · 경기 · 인천 전지역)</h2>
+    <p class="region-sub">지역을 누르면 상단 대표 타이틀이 해당 지역 기준으로 변경됩니다.</p>
+    <div class="region-tabs">
+      <button type="button" class="tab-btn active" onclick="showRegion('seoul', this)">서울특별시 (25개 구)</button>
+      <button type="button" class="tab-btn" onclick="showRegion('gyeonggi', this)">경기도 (주요 시·군)</button>
+      <button type="button" class="tab-btn" onclick="showRegion('incheon', this)">인천광역시 (10개 군·구)</button>
+    </div>
+    <div id="districtList" class="district-list"></div>
+  </section>
+
+  <!-- 3. 현장 사진 간편 상담 섹션 -->
   <section class="photo-quote-box">
     <div class="photo-quote-text">
       <span class="photo-quote-pill">현장 사진 간편 문의</span>
@@ -733,7 +735,7 @@
     </div>
   </section>
 
-  <!-- 작업 기준 4가지 -->
+  <!-- 4. 작업 기준 4가지 -->
   <section class="criteria-box">
     <div class="sec-head">
       <h2>현장 시공 및 관리 기준</h2>
@@ -763,7 +765,7 @@
     </div>
   </section>
 
-  <!-- 자주 묻는 질문 -->
+  <!-- 5. 자주 묻는 질문 -->
   <section class="faq-box">
     <div class="sec-head">
       <h2>자주 묻는 질문 (FAQ)</h2>
