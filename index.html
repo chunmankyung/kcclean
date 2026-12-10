@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title id="meta-title">(주)케이씨종합환경 | 서울·경기·인천 냄새제거·특수청소·에어컨·페인트 전문</title>
-  <meta id="meta-desc" name="description" content="서울·경기·인천 전지역 출장 시공. 냄새제거·담배쩐내·새집증후군, 쇼파·카페트 습식클리닝, 에어컨 분해세척, 특수·고압청소, 재해복구, 바닥코팅·줄눈·페인트 도장 전문 (주)케이씨종합환경." />
+  <meta id="meta-desc" name="description" content="서울·경기·인천 전지역 출장 시공. 냄새제거·담배 쩐내·새집증후군, 쇼파·카페트 습식클리닝, 에어컨 분해세척, 특수·고압청소, 재해복구, 바닥코팅·줄눈·페인트 도장 전문 (주)케이씨종합환경." />
   <style>
     :root {
       --primary: #0f3d68;
@@ -80,13 +80,13 @@
         radial-gradient(circle at 15% 85%, rgba(16, 185, 129, 0.18), transparent 45%),
         linear-gradient(135deg, var(--primary-dark), var(--primary));
       color: #fff;
-      padding: 46px 20px;
+      padding: 44px 20px;
     }
     .hero-inner {
       max-width: 1160px;
       margin: 0 auto;
       display: grid;
-      grid-template-columns: 1.35fr 0.9fr;
+      grid-template-columns: 1.2fr 1fr;
       gap: 28px;
       align-items: center;
     }
@@ -147,45 +147,42 @@
       font-size: 0.96rem;
     }
 
-    .visual-panel {
+    .hero-showcase {
       background: rgba(255, 255, 255, 0.08);
       border: 1px solid rgba(255, 255, 255, 0.18);
       border-radius: 18px;
-      padding: 20px;
+      padding: 14px;
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 10px;
     }
-    .visual-tile {
-      background: rgba(8, 35, 61, 0.72);
-      border: 1px solid rgba(255, 255, 255, 0.12);
+    .hero-photo-card {
+      position: relative;
       border-radius: 12px;
-      padding: 14px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: #08233d;
     }
-    .visual-tile.wide {
+    .hero-photo-card.main-span {
       grid-column: span 2;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      background: linear-gradient(90deg, rgba(14, 165, 233, 0.28), rgba(16, 185, 129, 0.22));
+      aspect-ratio: 16 / 9;
     }
-    .tile-label {
-      font-size: 0.75rem;
-      color: #93c5fd;
+    .hero-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .hero-photo-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 8px 12px;
+      background: linear-gradient(transparent, rgba(8, 23, 38, 0.88));
+      font-size: 0.82rem;
       font-weight: 700;
-      margin-bottom: 4px;
-    }
-    .tile-val {
-      font-size: 1.05rem;
-      font-weight: 800;
       color: #fff;
-      line-height: 1.3;
-    }
-    .tile-sub {
-      font-size: 0.78rem;
-      color: #cbd5e1;
-      margin-top: 3px;
     }
 
     .container {
@@ -265,48 +262,54 @@
     .service-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-      gap: 16px;
-      margin-bottom: 40px;
+      gap: 18px;
+      margin-bottom: 42px;
     }
     .service-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: 16px;
-      padding: 22px;
+      overflow: hidden;
       transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
       cursor: pointer;
       display: flex;
       flex-direction: column;
-      justify-content: space-between;
     }
     .service-card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 10px 22px rgba(15, 61, 104, 0.08);
+      box-shadow: 0 10px 22px rgba(15, 61, 104, 0.09);
       border-color: var(--accent);
     }
-    .card-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 12px;
+    .service-thumb {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: #e2e8f0;
+      overflow: hidden;
     }
-    .icon-box {
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: #e0f2fe;
-      color: var(--primary);
-      display: flex;
-      align-items: center;
-      justify-content: center;
+    .service-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
     }
     .service-num {
-      font-size: 0.76rem;
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      font-size: 0.75rem;
       font-weight: 800;
-      color: var(--primary);
-      background: #f1f5f9;
+      color: #fff;
+      background: rgba(8, 35, 61, 0.82);
       padding: 4px 10px;
       border-radius: 999px;
+    }
+    .service-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
     }
     .service-card h3 {
       font-size: 1.14rem;
@@ -333,6 +336,31 @@
       padding: 3px 8px;
       border-radius: 6px;
       font-weight: 600;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 38px;
+    }
+    .gallery-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .gallery-item img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+    }
+    .gallery-caption {
+      padding: 10px 12px;
+      font-size: 0.86rem;
+      font-weight: 700;
+      color: var(--primary-dark);
     }
 
     .showcase-banner {
@@ -475,26 +503,18 @@
       </div>
     </div>
 
-    <div class="visual-panel" aria-label="핵심 시공 요약">
-      <div class="visual-tile">
-        <div class="tile-label">출장 권역</div>
-        <div class="tile-val">서울 · 경기 · 인천</div>
-        <div class="tile-sub">김포 본사 · 강서 서울지사</div>
+    <div class="hero-showcase" aria-label="현장 시공 대표 사진">
+      <div class="hero-photo-card main-span">
+        <img id="hero-img" src="./사무실카페트시공.png" alt="사무실 카페트 습식 및 클리닝 현장" />
+        <div class="hero-photo-caption" id="hero-caption">사무실 카페트 습식 및 환경 클리닝 시공</div>
       </div>
-      <div class="visual-tile">
-        <div class="tile-label">배상책임보험</div>
-        <div class="tile-val">10억원 가입</div>
-        <div class="tile-sub">삼성화재 영업배상책임</div>
+      <div class="hero-photo-card">
+        <img src="./시스템에어컨.png" alt="천장형 시스템 에어컨 분해 세척" />
+        <div class="hero-photo-caption">시스템 에어컨 분해 세척</div>
       </div>
-      <div class="visual-tile wide">
-        <div>
-          <div class="tile-label">전문 분야</div>
-          <div class="tile-val">냄새제거 · 에어컨 · 습식 · 고압 · 도장 9개 분야</div>
-          <div class="tile-sub">원하는 지역과 시공 분야를 누르면 상단 제목이 즉시 바뀝니다</div>
-        </div>
-        <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="#7dd3fc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path>
-        </svg>
+      <div class="hero-photo-card">
+        <img src="./바닥에폭시코팅.png" alt="상업·공장 바닥 에폭시 코팅" />
+        <div class="hero-photo-caption">바닥 에폭시 코팅 시공</div>
       </div>
     </div>
   </div>
@@ -520,17 +540,26 @@
   <div class="section-head">
     <div>
       <h2 class="section-title">9대 전문 시공 분야</h2>
-      <p class="section-sub">카드를 클릭하면 해당 분야 맞춤 문구로 상단 배너가 갱신됩니다.</p>
+      <p class="section-sub">카드를 클릭하면 해당 분야 사진과 맞춤 문구로 상단 배너가 갱신됩니다.</p>
     </div>
   </div>
 
   <div class="service-grid" id="service-grid"></div>
 
+  <div class="section-head">
+    <div>
+      <h2 class="section-title">공정별 현장 시공 사진 갤러리</h2>
+      <p class="section-sub">고압세척, 담배·악취 제거, 화재 복구, 쓰레기집 정리, 바닥 클리닝 등 주요 공정 사진입니다.</p>
+    </div>
+  </div>
+
+  <div class="gallery-grid" id="gallery-grid"></div>
+
   <div class="showcase-banner">
     <div>
-      <h3>실제 현장 시공 사진과 작업 과정은 공식 블로그에서 확인하세요</h3>
+      <h3>실제 현장 시공 기록과 상세 후기는 공식 블로그에서 확인하세요</h3>
       <p>
-        냄새제거, 에어컨 세척, 습식 클리닝, 고압세척 및 도장 작업 등 현장에서 진행한 시공 기록과 전·후 과정을 네이버 블로그에 정리하고 있습니다.
+        냄새제거, 에어컨 세척, 습식 클리닝, 고압세척 및 복구 작업 등 현장에서 진행한 시공 과정과 결과를 네이버 블로그에 정리하고 있습니다.
       </p>
     </div>
     <a href="https://blog.naver.com/ckm5699" target="_blank" rel="noopener" class="btn-main">네이버 블로그 바로가기</a>
@@ -592,82 +621,85 @@
     "인천": ["서구(청라·검단)", "계양구", "부평구", "남동구", "연수구(송도)", "미추홀구", "중구(영종)", "동구", "강화군", "옹진군"]
   };
 
-  const icons = {
-    wind: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.59 4.59A2 2 0 1 1 11 8H2m10.59 11.41A2 2 0 1 0 14 16H2m15.73-8.27A2.5 2.5 0 1 1 19.5 12H2"/></svg>`,
-    sparkles: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l1.9 5.8L20 10.7l-5.1 3.7L16.8 20 12 16.5 7.2 20l1.9-5.6L4 10.7l6.1-1.9L12 3z"/></svg>`,
-    fan: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 9c0-3.5 4-4.5 4-1.5S13.5 12 12 12zm3 3c3.5 0 4.5 4 1.5 4S12 13.5 12 12zm-3 3c0 3.5-4 4.5-4 1.5S10.5 12 12 12zm-3-3c-3.5 0-4.5-4-1.5-4S12 10.5 12 12z"/></svg>`,
-    zap: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>`,
-    shield: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>`,
-    factory: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20V8l-6 4V8l-6 4V4H2v16z"/></svg>`,
-    layers: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>`,
-    grid: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>`,
-    paint: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 11H5m14 0a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2m14 0V9a2 2 0 0 0-2-2M5 11V9a2 2 0 0 1 2-2m0 0V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2M7 7h10"/></svg>`
-  };
+  function imgPath(fileName) {
+    return encodeURI(`./${fileName}`);
+  }
 
   const services = [
     {
       num: "01",
-      icon: icons.wind,
+      file: "담배냄새제거.png",
       title: "냄새제거 · 새집증후군",
       desc: "묵은 담배 쩐내, 생활·화재 악취, 하수구 냄새 진단 및 제거, 신축·인테리어 후 새집증후군 유해물질 저감 시공.",
       tags: ["담배쩐내제거", "생활·화재악취", "하수구냄새진단", "새집증후군시공"]
     },
     {
       num: "02",
-      icon: icons.sparkles,
+      file: "쇼파습식클리닝.png",
       title: "종합 · 정기 청소",
       desc: "상가·사무실 정기 관리, 건물 공용부 관리, 쇼파·카페트 습식 클리닝 및 위생 세척.",
       tags: ["상가·사무실정기청소", "쇼파습식클리닝", "카페트세척", "건물위생관리"]
     },
     {
       num: "03",
-      icon: icons.fan,
+      file: "시스템에어컨.png",
       title: "냉난방 · 설비 클리닝",
       desc: "벽걸이·스탠드 및 천장형 1way·4way 시스템에어컨 분해 세척, 공조기·팬코일 위생 관리.",
       tags: ["벽걸이·스탠드", "천장형1way·4way", "분해고압세척", "공조기·팬코일"]
     },
     {
       num: "04",
-      icon: icons.zap,
+      file: "고압세척.png",
       title: "특수 · 고압 청소",
-      desc: "건물 외벽·주차장 고압세척, 찌든 기름때 세척, 특수 현장 정리 및 복원 청소.",
-      tags: ["외벽·주차장고압세척", "기름때·찌든때제거", "특수현장복원", "고압세척"]
+      desc: "건물 외벽·주차장 고압세척, 찌든 기름때 세척, 쓰레기집 정리 등 특수 현장 복원 청소.",
+      tags: ["외벽·주차장고압세척", "기름때·찌든때제거", "쓰레기집정리", "특수현장복원"]
     },
     {
       num: "05",
-      icon: icons.shield,
+      file: "화재청소.png",
       title: "재해복구 클리닝",
       desc: "화재 그을음·탄내 제거 및 복구, 배관 누수·침수 피해 오염 제거 및 건조 작업.",
       tags: ["화재그을음복구", "화재탄내제거", "누수·침수복구", "현장건조복구"]
     },
     {
       num: "06",
-      icon: icons.factory,
+      file: "바닥청소.png",
       title: "산업 · 공장 위생 청소",
-      desc: "공장 작업장 바닥 세척, 주방·식당·공장 후드 및 덕트 기름때 제거, 산업 분진 크리닝.",
-      tags: ["공장바닥세척", "후드·덕트기름때", "산업설비위생", "작업장분진제거"]
+      desc: "공장·상가 바닥 세척, 설비 주변 오염 제거, 산업·업무 공간 위생 관리.",
+      tags: ["공장·상가바닥세척", "설비위생관리", "오염제거", "현장정돈"]
     },
     {
       num: "07",
-      icon: icons.layers,
+      file: "바닥에폭시코팅.png",
       title: "바닥 코팅 · 시공",
-      desc: "데코타일·대리석·테라조 박리 및 왁스 코팅, 상가·창고·주차장 에폭시·우레탄 바닥 시공.",
-      tags: ["바닥박리·코팅", "대리석·데코타일", "에폭시·우레탄", "상가·사무실바닥"]
+      desc: "상가·창고·주차장 에폭시·우레탄 바닥 시공, 데코타일·대리석·테라조 바닥 관리.",
+      tags: ["에폭시·우레탄", "바닥코팅", "상가·창고바닥", "주차장바닥"]
     },
     {
       num: "08",
-      icon: icons.grid,
-      title: "줄눈 · 타일 · 탄성코트",
-      desc: "욕실·현관·베란다 줄눈 시공, 타일 보수 및 결로·곰팡이 예방 베란다 탄성코트 시공.",
-      tags: ["욕실·현관줄눈", "베란다탄성코트", "타일보수", "결로·곰팡이예방"]
+      file: "사무실카페트시공.png",
+      title: "사무실 · 카페트 시공 및 관리",
+      desc: "사무실·업무공간 카페트 클리닝 및 바닥 환경 정비, 결로·오염 예방 관리.",
+      tags: ["사무실카페트", "업무공간관리", "위생정비", "환경개선"]
     },
     {
       num: "09",
-      icon: icons.paint,
-      title: "페인트 도장 시공",
-      desc: "상가·사무실·학원·공장 내외벽 도장, 원상복구 페인트 및 바닥 에폭시 도장 시공.",
-      tags: ["상가·사무실도장", "원상복구페인트", "공장·창고도장", "바닥에폭시도장"]
+      file: "쓰레기집청소.png",
+      title: "특수 현장 정리 · 원상복구",
+      desc: "장기간 방치된 실내·쓰레기집 정리 및 폐기물 반출 후 실내 클리닝과 원상복구 연계.",
+      tags: ["쓰레기집청소", "실내정리·반출", "악취·오염제거", "원상복구연계"]
     }
+  ];
+
+  const galleryItems = [
+    { file: "고압세척.png", label: "현관·외부 고압세척" },
+    { file: "담배냄새제거.png", label: "실내 담배·악취 제거" },
+    { file: "화재청소.png", label: "화재 그을음·재해복구" },
+    { file: "쓰레기집청소.png", label: "쓰레기집 정리·복구" },
+    { file: "바닥청소.png", label: "상업공간 바닥 클리닝" },
+    { file: "바닥에폭시코팅.png", label: "바닥 에폭시 코팅" },
+    { file: "시스템에어컨.png", label: "시스템 에어컨 세척" },
+    { file: "쇼파습식클리닝.png", label: "쇼파 습식 클리닝" }
   ];
 
   let currentDistrict = "서울·경기·인천 전지역";
@@ -679,6 +711,14 @@
     const svcText = currentService ? currentService : "냄새제거·특수청소·에어컨·페인트 종합환경";
     titleEl.textContent = `${currentDistrict} ${svcText} 전문 시공`;
     metaTitle.textContent = `${currentDistrict} ${svcText} | (주)케이씨종합환경`;
+  }
+
+  function setHeroPhoto(fileName, captionText) {
+    const heroImg = document.getElementById("hero-img");
+    const heroCap = document.getElementById("hero-caption");
+    heroImg.src = imgPath(fileName);
+    heroImg.alt = captionText;
+    heroCap.textContent = captionText;
   }
 
   function selectArea(areaName) {
@@ -708,27 +748,45 @@
       const card = document.createElement("div");
       card.className = "service-card";
       card.innerHTML = `
-        <div>
-          <div class="card-top">
-            <div class="icon-box">${s.icon}</div>
-            <span class="service-num">CATEGORY ${s.num}</span>
-          </div>
-          <h3>${s.title}</h3>
-          <p>${s.desc}</p>
+        <div class="service-thumb">
+          <img src="${imgPath(s.file)}" alt="${s.title}" loading="lazy" />
+          <span class="service-num">CATEGORY ${s.num}</span>
         </div>
-        <div class="service-tags">${s.tags.map(t => `<span>#${t}</span>`).join("")}</div>
+        <div class="service-body">
+          <div>
+            <h3>${s.title}</h3>
+            <p>${s.desc}</p>
+          </div>
+          <div class="service-tags">${s.tags.map(t => `<span>#${t}</span>`).join("")}</div>
+        </div>
       `;
       card.onclick = () => {
         currentService = s.title;
         updateHero();
+        setHeroPhoto(s.file, s.title);
         window.scrollTo({ top: 0, behavior: "smooth" });
       };
       grid.appendChild(card);
     });
   }
 
+  function renderGallery() {
+    const gGrid = document.getElementById("gallery-grid");
+    gGrid.innerHTML = "";
+    galleryItems.forEach(item => {
+      const box = document.createElement("div");
+      box.className = "gallery-item";
+      box.innerHTML = `
+        <img src="${imgPath(item.file)}" alt="${item.label}" loading="lazy" />
+        <div class="gallery-caption">${item.label}</div>
+      `;
+      gGrid.appendChild(box);
+    });
+  }
+
   selectArea("서울");
   renderServices();
+  renderGallery();
 </script>
 </body>
 </html>
