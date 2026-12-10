@@ -1,1 +1,173 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>냄새제거·담배쩐내·새집증후군 전문 시공 | (주)케이씨종합환경</title>
+  <meta name="description" content="서울·경기·인천 전지역 출장. 묵은 담배 쩐내, 화재·생활 악취, 하수구 냄새 원인 진단 및 제거, 신축·인테리어 새집증후군 유해물질 저감 시공." />
+  <link rel="icon" type="image/png" href="./favicon.png" />
+  <link rel="apple-touch-icon" href="./favicon.png" />
+  <style>
+    :root { --primary:#0f3d68; --primary-dark:#08233d; --accent:#0ea5e9; --emerald:#10b981; --kakao:#fee500; --bg:#f1f5f9; --card:#fff; --text:#0f172a; --muted:#475569; --border:#e2e8f0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:-apple-system,BlinkMacSystemFont,"Pretendard","Malgun Gothic",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; padding-bottom:78px; }
+    a { text-decoration:none; color:inherit; }
+    header { background:rgba(255,255,255,0.96); border-bottom:1px solid var(--border); position:sticky; top:0; z-index:100; }
+    .nav-wrap { max-width:1100px; margin:0 auto; padding:13px 20px; display:flex; justify-content:space-between; align-items:center; gap:10px; }
+    .logo { font-size:1.15rem; font-weight:800; color:var(--primary); display:flex; flex-direction:column; line-height:1.2; }
+    .logo span { font-size:0.72rem; font-weight:600; color:var(--muted); }
+    .nav-links { display:flex; gap:8px; }
+    .btn-nav { padding:8px 13px; border-radius:8px; font-weight:700; font-size:0.86rem; }
+    .btn-home { background:#e2e8f0; color:var(--text); }
+    .btn-call { background:var(--primary); color:#fff; }
 
+    .sub-hero { background:linear-gradient(135deg,var(--primary-dark),var(--primary)); color:#fff; padding:42px 20px; }
+    .sub-hero-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1.15fr 1fr; gap:26px; align-items:center; }
+    .cat-badge { display:inline-block; background:rgba(255,255,255,0.16); padding:5px 12px; border-radius:999px; font-size:0.8rem; font-weight:700; margin-bottom:12px; }
+    .sub-hero h1 { font-size:1.85rem; font-weight:800; line-height:1.32; margin-bottom:12px; word-break:keep-all; }
+    .sub-hero p { color:#e2e8f0; font-size:0.97rem; margin-bottom:22px; word-break:keep-all; }
+    .hero-btns { display:flex; flex-wrap:wrap; gap:10px; }
+    .btn-main { background:var(--emerald); color:#fff; padding:12px 18px; border-radius:10px; font-weight:800; font-size:0.92rem; }
+    .btn-kakao { background:var(--kakao); color:#191919; padding:12px 18px; border-radius:10px; font-weight:800; font-size:0.92rem; }
+    .hero-img-box { border-radius:16px; overflow:hidden; border:1px solid rgba(255,255,255,0.2); aspect-ratio:4/3; }
+    .hero-img-box img { width:100%; height:100%; object-fit:cover; display:block; }
+
+    .container { max-width:1100px; margin:0 auto; padding:36px 20px; }
+    .card-box { background:var(--card); border:1px solid var(--border); border-radius:16px; padding:26px; margin-bottom:24px; }
+    .sec-title { font-size:1.3rem; font-weight:800; color:var(--primary-dark); margin-bottom:14px; }
+    .grid-2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+    .info-item { background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:18px; }
+    .info-item strong { display:block; font-size:1.02rem; color:var(--primary); margin-bottom:6px; }
+    .info-item p { font-size:0.9rem; color:var(--muted); word-break:keep-all; }
+
+    .step-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+    .step-card { border:1px solid var(--border); border-radius:12px; padding:18px; background:#fff; }
+    .step-num { display:inline-block; background:#e0f2fe; color:#0284c7; font-weight:800; font-size:0.78rem; padding:3px 9px; border-radius:6px; margin-bottom:8px; }
+    .step-card h3 { font-size:1rem; font-weight:800; margin-bottom:6px; }
+    .step-card p { font-size:0.87rem; color:var(--muted); word-break:keep-all; }
+
+    .other-nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .other-chip { padding:8px 13px; background:#f8fafc; border:1px solid var(--border); border-radius:8px; font-size:0.85rem; font-weight:700; }
+    .other-chip:hover { background:#e0f2fe; border-color:#0284c7; color:#0369a1; }
+
+    footer { background:#0f172a; color:#cbd5e1; padding:34px 20px; font-size:0.85rem; }
+    .footer-inner { max-width:1100px; margin:0 auto; line-height:1.85; }
+    .footer-inner strong { color:#fff; }
+    .floating-bar { position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); display:flex; padding:10px 14px; gap:8px; z-index:200; }
+    .floating-bar a { flex:1; text-align:center; padding:12px 6px; border-radius:10px; font-weight:800; font-size:0.88rem; }
+    .f-tel { background:var(--primary); color:#fff; }
+    .f-sms { background:var(--emerald); color:#fff; }
+    .f-kakao { background:var(--kakao); color:#191919; }
+    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } }
+    @media (min-width:768px) { .floating-bar { display:none; } body { padding-bottom:0; } }
+  </style>
+</head>
+<body>
+<header>
+  <div class="nav-wrap">
+    <a href="./index.html" class="logo">(주)케이씨종합환경<span>KC Integrated Environmental Solutions · 김포종합환경</span></a>
+    <div class="nav-links">
+      <a href="./index.html" class="btn-nav btn-home">전체 분야</a>
+      <a href="tel:1877-2981" class="btn-nav btn-call">1877-2981</a>
+    </div>
+  </div>
+</header>
+
+<section class="sub-hero">
+  <div class="sub-hero-inner">
+    <div>
+      <span class="cat-badge">CATEGORY 01 · 냄새제거 · 새집증후군</span>
+      <h1>묵은 담배 쩐내·생활 악취 제거 및 새집증후군 전문 시공</h1>
+      <p>방향제로 덮는 임시방편이 아닙니다. 벽지·천장·공조 라인·바닥 틈새에 스며든 오염원과 새집증후군 유해물질을 전문 장비와 전용 공정으로 근본 저감합니다.</p>
+      <div class="hero-btns">
+        <a href="tel:1877-2981" class="btn-main">대표상담 1877-2981</a>
+        <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="btn-kakao">카카오톡 1:1 상담</a>
+      </div>
+    </div>
+    <div class="hero-img-box">
+      <img src="./담배냄새제거.png" alt="실내 담배 냄새 제거 및 탈취 시공 현장" />
+    </div>
+  </div>
+</section>
+
+<main class="container">
+  <div class="card-box">
+    <h2 class="sec-title">주요 시공 대상 및 해결 분야</h2>
+    <div class="grid-2">
+      <div class="info-item">
+        <strong>실내 묵은 담배(니코틴) 쩐내 제거</strong>
+        <p>장기간 흡연으로 벽지·천장·창틀·문틀에 고착된 니코틴 타르와 배어 있는 담배 쩐내를 표면 세정 및 공간 탈취 공정으로 제거합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>신축·리모델링 새집증후군 시공</strong>
+        <p>입주 전 자재·가구에서 방출되는 포름알데히드 및 휘발성 유해물질을 분해·저감하여 어린 자녀와 가족이 안심하고 입주할 수 있도록 시공합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>하수구·배관 악취 원인 진단</strong>
+        <p>가스 측정 장비와 내시경 점검으로 욕실·싱크대·우수관 등 악취 유입 경로를 정확히 찾아 트랩 및 차단 솔루션을 적용합니다.</p>
+      </div>
+      <div class="info-item">
+        <strong>화재 탄내·반려동물·곰팡이 악취</strong>
+        <p>일반 환기만으로 빠지지 않는 화재 후 탄내, 반려동물 체취, 누수 후 곰팡이 냄새를 공간 구조에 맞춰 단계별로 탈취합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">현장 시공 진행 절차</h2>
+    <div class="step-grid">
+      <div class="step-card">
+        <span class="step-num">STEP 01</span>
+        <h3>오염원 및 유입 경로 진단</h3>
+        <p>현장 면적, 마감재 재질, 냄새 발생 지점을 점검하고 계측 장비로 수치를 확인합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 02</span>
+        <h3>표면 오염 세정 및 보양</h3>
+        <p>전자기기·가구를 보양한 뒤 니코틴·그을음·유분 등 냄새의 원인이 되는 표면 잔류물을 1차 제거합니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 03</span>
+        <h3>미세 분무 및 공간 분해 시공</h3>
+        <p>ULV 초미립 분무 장비와 전용 탈취·분해 장비를 가동해 벽면과 천장 깊은 곳까지 침투시킵니다.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">STEP 04</span>
+        <h3>환기·건조 및 최종 확인</h3>
+        <p>충분한 반응 및 건조 후 실내 공기 상태를 점검하고 고객님께 관리 요령을 안내합니다.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="card-box">
+    <h2 class="sec-title">다른 시공 분야 바로가기</h2>
+    <div class="other-nav">
+      <a href="./general.html" class="other-chip">02. 종합·정기·쇼파클리닝</a>
+      <a href="./ac.html" class="other-chip">03. 시스템에어컨·공조기</a>
+      <a href="./high-pressure.html" class="other-chip">04. 특수·고압세척</a>
+      <a href="./disaster.html" class="other-chip">05. 재해·화재복구</a>
+      <a href="./industrial.html" class="other-chip">06. 산업·공장 위생청소</a>
+      <a href="./coating.html" class="other-chip">07. 바닥 에폭시·코팅</a>
+      <a href="./office-carpet.html" class="other-chip">08. 사무실·카페트 관리</a>
+      <a href="./restoration.html" class="other-chip">09. 쓰레기집·원상복구</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <strong>(주)케이씨종합환경 (KC Integrated Environmental Solutions) · 김포종합환경</strong><br />
+    본사 주소: 경기도 김포시 김포한강9로 95, 303-744호 | 서울지사: 서울특별시 강서구<br />
+    대표번호: 1877-2981 | 직통상담: 010-8570-8222 | 팩스: 0504-220-8222 | 이메일: ckm5699@naver.com<br />
+    카카오톡 상담: http://pf.kakao.com/_xfxojDG/chat (@김포종합환경) | 공식 블로그: https://blog.naver.com/ckm5699<br />
+    보증보험: 삼성화재 영업배상책임보험 10억원 가입 업체
+  </div>
+</footer>
+
+<div class="floating-bar">
+  <a href="tel:1877-2981" class="f-tel">전화상담</a>
+  <a href="sms:010-8570-8222?body=[냄새제거문의] 지역/평수/내용: " class="f-sms">문자견적</a>
+  <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="f-kakao">카톡상담</a>
+</div>
+</body>
+</html>
