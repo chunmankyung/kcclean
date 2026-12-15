@@ -40,6 +40,16 @@
     .info-item strong { display:block; font-size:1.02rem; color:var(--primary); margin-bottom:6px; }
     .info-item p { font-size:0.9rem; color:var(--muted); word-break:keep-all; }
 
+    .ba-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .ba-card { border:1px solid var(--border); border-radius:12px; overflow:hidden; background:#f8fafc; }
+    .ba-img-wrap { position:relative; aspect-ratio:4/3; overflow:hidden; }
+    .ba-img-wrap img { width:100%; height:100%; object-fit:cover; display:block; }
+    .ba-badge { position:absolute; top:10px; left:10px; padding:4px 10px; border-radius:6px; font-size:0.78rem; font-weight:800; color:#fff; }
+    .badge-before { background:#64748b; }
+    .badge-during { background:#0284c7; }
+    .badge-after { background:#10b981; }
+    .ba-caption { padding:12px 14px; font-size:0.88rem; font-weight:700; color:var(--text); }
+
     .step-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
     .step-card { border:1px solid var(--border); border-radius:12px; padding:18px; background:#fff; }
     .step-num { display:inline-block; background:#e0f2fe; color:#0284c7; font-weight:800; font-size:0.78rem; padding:3px 9px; border-radius:6px; margin-bottom:8px; }
@@ -58,7 +68,7 @@
     .f-tel { background:var(--primary); color:#fff; }
     .f-sms { background:var(--emerald); color:#fff; }
     .f-kakao { background:var(--kakao); color:#191919; }
-    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } }
+    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } .ba-grid { grid-template-columns:1fr; } }
     @media (min-width:768px) { .floating-bar { display:none; } body { padding-bottom:0; } }
   </style>
 </head>
@@ -92,82 +102,16 @@
 
 <main class="container">
   <div class="card-box">
-    <h2 class="sec-title">주요 시공 대상 및 해결 분야</h2>
-    <div class="grid-2">
-      <div class="info-item">
-        <strong>실내 묵은 담배(니코틴) 쩐내 제거</strong>
-        <p>장기간 흡연으로 벽지·천장·창틀·문틀에 고착된 니코틴 타르와 배어 있는 담배 쩐내를 표면 세정 및 공간 탈취 공정으로 제거합니다.</p>
+    <h2 class="sec-title">시공 전 · 중 · 후 현장 비교</h2>
+    <div class="ba-grid">
+      <div class="ba-card">
+        <div class="ba-img-wrap">
+          <span class="ba-badge badge-before">시공 전</span>
+          <img src="./1번전.png" alt="냄새제거 시공 전 니코틴 황변 및 악취 오염 상태" />
+        </div>
+        <div class="ba-caption">묵은 니코틴 타르 및 악취 오염 상태</div>
       </div>
-      <div class="info-item">
-        <strong>신축·리모델링 새집증후군 시공</strong>
-        <p>입주 전 자재·가구에서 방출되는 포름알데히드 및 휘발성 유해물질을 분해·저감하여 어린 자녀와 가족이 안심하고 입주할 수 있도록 시공합니다.</p>
-      </div>
-      <div class="info-item">
-        <strong>하수구·배관 악취 원인 진단</strong>
-        <p>가스 측정 장비와 내시경 점검으로 욕실·싱크대·우수관 등 악취 유입 경로를 정확히 찾아 트랩 및 차단 솔루션을 적용합니다.</p>
-      </div>
-      <div class="info-item">
-        <strong>화재 탄내·반려동물·곰팡이 악취</strong>
-        <p>일반 환기만으로 빠지지 않는 화재 후 탄내, 반려동물 체취, 누수 후 곰팡이 냄새를 공간 구조에 맞춰 단계별로 탈취합니다.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="card-box">
-    <h2 class="sec-title">현장 시공 진행 절차</h2>
-    <div class="step-grid">
-      <div class="step-card">
-        <span class="step-num">STEP 01</span>
-        <h3>오염원 및 유입 경로 진단</h3>
-        <p>현장 면적, 마감재 재질, 냄새 발생 지점을 점검하고 계측 장비로 수치를 확인합니다.</p>
-      </div>
-      <div class="step-card">
-        <span class="step-num">STEP 02</span>
-        <h3>표면 오염 세정 및 보양</h3>
-        <p>전자기기·가구를 보양한 뒤 니코틴·그을음·유분 등 냄새의 원인이 되는 표면 잔류물을 1차 제거합니다.</p>
-      </div>
-      <div class="step-card">
-        <span class="step-num">STEP 03</span>
-        <h3>미세 분무 및 공간 분해 시공</h3>
-        <p>ULV 초미립 분무 장비와 전용 탈취·분해 장비를 가동해 벽면과 천장 깊은 곳까지 침투시킵니다.</p>
-      </div>
-      <div class="step-card">
-        <span class="step-num">STEP 04</span>
-        <h3>환기·건조 및 최종 확인</h3>
-        <p>충분한 반응 및 건조 후 실내 공기 상태를 점검하고 고객님께 관리 요령을 안내합니다.</p>
-      </div>
-    </div>
-  </div>
-
-  <div class="card-box">
-    <h2 class="sec-title">다른 시공 분야 바로가기</h2>
-    <div class="other-nav">
-      <a href="./general.html" class="other-chip">02. 종합·정기·쇼파클리닝</a>
-      <a href="./ac.html" class="other-chip">03. 시스템에어컨·공조기</a>
-      <a href="./high-pressure.html" class="other-chip">04. 특수·고압세척</a>
-      <a href="./disaster.html" class="other-chip">05. 재해·화재복구</a>
-      <a href="./industrial.html" class="other-chip">06. 산업·공장 위생청소</a>
-      <a href="./coating.html" class="other-chip">07. 바닥 에폭시·코팅</a>
-      <a href="./office-carpet.html" class="other-chip">08. 사무실·카페트 관리</a>
-      <a href="./restoration.html" class="other-chip">09. 쓰레기집·원상복구</a>
-    </div>
-  </div>
-</main>
-
-<footer>
-  <div class="footer-inner">
-    <strong>(주)케이씨종합환경 (KC Integrated Environmental Solutions) · 김포종합환경</strong><br />
-    본사 주소: 경기도 김포시 김포한강9로 95, 303-744호 | 서울지사: 서울특별시 강서구<br />
-    대표번호: 1877-2981 | 직통상담: 010-8570-8222 | 팩스: 0504-220-8222 | 이메일: ckm5699@naver.com<br />
-    카카오톡 상담: http://pf.kakao.com/_xfxojDG/chat (@김포종합환경) | 공식 블로그: https://blog.naver.com/ckm5699<br />
-    보증보험: 삼성화재 영업배상책임보험 10억원 가입 업체
-  </div>
-</footer>
-
-<div class="floating-bar">
-  <a href="tel:1877-2981" class="f-tel">전화상담</a>
-  <a href="sms:010-8570-8222?body=[냄새제거문의] 지역/평수/내용: " class="f-sms">문자견적</a>
-  <a href="http://pf.kakao.com/_xfxojDG/chat" target="_blank" rel="noopener" class="f-kakao">카톡상담</a>
-</div>
-</body>
-</html>
+      <div class="ba-card">
+        <div class="ba-img-wrap">
+          <span class="ba-badge badge-during">시공 중</span>
+          <img src="./1번중.
