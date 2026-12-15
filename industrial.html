@@ -37,6 +37,15 @@
     .info-item { background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:18px; }
     .info-item strong { display:block; font-size:1.02rem; color:var(--primary); margin-bottom:6px; }
     .info-item p { font-size:0.9rem; color:var(--muted); word-break:keep-all; }
+    .ba-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+    .ba-card { border:1px solid var(--border); border-radius:12px; overflow:hidden; background:#f8fafc; }
+    .ba-img-wrap { position:relative; aspect-ratio:4/3; overflow:hidden; }
+    .ba-img-wrap img { width:100%; height:100%; object-fit:cover; display:block; }
+    .ba-badge { position:absolute; top:10px; left:10px; padding:4px 10px; border-radius:6px; font-size:0.78rem; font-weight:800; color:#fff; }
+    .badge-before { background:#64748b; }
+    .badge-during { background:#0284c7; }
+    .badge-after { background:#10b981; }
+    .ba-caption { padding:12px 14px; font-size:0.88rem; font-weight:700; color:var(--text); }
     .step-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
     .step-card { border:1px solid var(--border); border-radius:12px; padding:18px; background:#fff; }
     .step-num { display:inline-block; background:#e0f2fe; color:#0284c7; font-weight:800; font-size:0.78rem; padding:3px 9px; border-radius:6px; margin-bottom:8px; }
@@ -53,7 +62,7 @@
     .f-tel { background:var(--primary); color:#fff; }
     .f-sms { background:var(--emerald); color:#fff; }
     .f-kakao { background:var(--kakao); color:#191919; }
-    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } }
+    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } .ba-grid { grid-template-columns:1fr; } }
     @media (min-width:768px) { .floating-bar { display:none; } body { padding-bottom:0; } }
   </style>
 </head>
@@ -86,6 +95,33 @@
 </section>
 
 <main class="container">
+  <div class="card-box">
+    <h2 class="sec-title">시공 전 · 중 · 후 현장 비교</h2>
+    <div class="ba-grid">
+      <div class="ba-card">
+        <div class="ba-img-wrap">
+          <span class="ba-badge badge-before">시공 전</span>
+          <img src="./6번전.png" alt="공장 산업설비 청소 전 바닥 기름때 및 산업 분진 오염 상태" />
+        </div>
+        <div class="ba-caption">공장 바닥 고착 기름때 및 산업 분진 오염</div>
+      </div>
+      <div class="ba-card">
+        <div class="ba-img-wrap">
+          <span class="ba-badge badge-during">시공 중</span>
+          <img src="./6번중.png" alt="공장 산업설비 청소 중 탑승식 바닥 세정 장비 작업" />
+        </div>
+        <div class="ba-caption">산업용 바닥 세정 장비 유분·분진 제거</div>
+      </div>
+      <div class="ba-card">
+        <div class="ba-img-wrap">
+          <span class="ba-badge badge-after">시공 후</span>
+          <img src="./6번후.png" alt="공장 산업설비 청소 후 깨끗하게 정리된 작업장 바닥" />
+        </div>
+        <div class="ba-caption">기름때·슬러지 제거 완료 후 안전한 작업장</div>
+      </div>
+    </div>
+  </div>
+
   <div class="card-box">
     <h2 class="sec-title">주요 산업·공장 클리닝 영역</h2>
     <div class="grid-2">
