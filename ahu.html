@@ -37,7 +37,7 @@
     .info-item { background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:18px; }
     .info-item strong { display:block; font-size:1.02rem; color:var(--primary); margin-bottom:6px; }
     .info-item p { font-size:0.9rem; color:var(--muted); word-break:keep-all; }
-    .photo-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; }
+    .photo-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
     .photo-card { border:1px solid var(--border); border-radius:12px; overflow:hidden; background:#f8fafc; }
     .photo-card img { width:100%; aspect-ratio:4/3; object-fit:cover; display:block; }
     .photo-cap { padding:12px 14px; font-size:0.88rem; font-weight:700; color:var(--primary-dark); }
@@ -57,7 +57,7 @@
     .f-tel { background:var(--primary); color:#fff; }
     .f-sms { background:var(--emerald); color:#fff; }
     .f-kakao { background:var(--kakao); color:#191919; }
-    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } }
+    @media (max-width:860px) { .sub-hero-inner { grid-template-columns:1fr; } .photo-grid { grid-template-columns:1fr; } }
     @media (min-width:768px) { .floating-bar { display:none; } body { padding-bottom:0; } }
   </style>
 </head>
@@ -84,7 +84,7 @@
       </div>
     </div>
     <div class="hero-img-box">
-      <img src="./공조기청소.png" alt="공조기 내부 코일 세척 작업 현장" />
+      <img src="./2번후.png" onerror="this.src='./2번전.png'" alt="공조기 내부 코일 세척 완료 현장" />
     </div>
   </div>
 </section>
@@ -113,23 +113,19 @@
   </div>
 
   <div class="card-box">
-    <h2 class="sec-title">현장 시공 사례 (4컷 갤러리)</h2>
+    <h2 class="sec-title">현장 시공 전 · 중 · 후</h2>
     <div class="photo-grid">
       <div class="photo-card">
-        <img src="./ahu1.jpg" onerror="this.src='./공조기청소.png'" alt="공조기 내부 오염 진단 1" />
-        <div class="photo-cap">01. 공조기(AHU) 내부 코일·드레인 팬 오염 상태 점검</div>
+        <img src="./2번전.png" alt="공조기 청소 전 내부 코일 및 송풍기 오염 상태" />
+        <div class="photo-cap">시공 전 · 내부 코일 및 챔버 분진 오염</div>
       </div>
       <div class="photo-card">
-        <img src="./공조기청소.png" alt="공조기 내부 코일 세정 작업 2" />
-        <div class="photo-cap">02. 열교환 코일 핀 브러싱 및 내부 세정 작업</div>
+        <img src="./2번중.png" alt="공조기 청소 중 고압 세척 및 오수 흡입 작업" />
+        <div class="photo-cap">시공 중 · 고압 약제 세정 및 오수 흡입</div>
       </div>
       <div class="photo-card">
-        <img src="./ahu3.jpg" onerror="this.src='./공조기청소.png'" alt="덕트 및 필터 위생 케어 3" />
-        <div class="photo-cap">03. 덕트 라인 분진 제거 및 필터 세척·정비</div>
-      </div>
-      <div class="photo-card">
-        <img src="./ahu4.jpg" onerror="this.src='./공조기청소.png'" alt="공조기 시운전 및 정리 완료 4" />
-        <div class="photo-cap">04. 드레인 배수 확인, 살균 마무리 및 시운전</div>
+        <img src="./2번후.png" alt="공조기 청소 후 세척 및 살균 완료 상태" />
+        <div class="photo-cap">시공 후 · 코일 및 내부 금속 복원 완료</div>
       </div>
     </div>
   </div>
